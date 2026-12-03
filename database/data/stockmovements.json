@@ -1,0 +1,112 @@
+[
+  {
+    "_id": {
+      "$oid": "64a000000000000000000c01"
+    },
+    "item": {
+      "$oid": "64a000000000000000000b01"
+    },
+    "itemName": "Canned sardines 155g",
+    "sku": "SKU-1001",
+    "type": "in",
+    "quantity": 24,
+    "quantityBefore": 24,
+    "quantityAfter": 48,
+    "note": "Delivery from Harvest Foods",
+    "createdAt": {
+      "$date": "2026-11-27T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "64a000000000000000000c02"
+    },
+    "item": {
+      "$oid": "64a000000000000000000b02"
+    },
+    "itemName": "Instant noodles",
+    "sku": "SKU-1002",
+    "type": "out",
+    "quantity": 18,
+    "quantityBefore": 30,
+    "quantityAfter": 12,
+    "note": "Weekend sales",
+    "createdAt": {
+      "$date": "2026-11-29T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-29T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "64a000000000000000000c03"
+    },
+    "item": {
+      "$oid": "64a000000000000000000b03"
+    },
+    "itemName": "Cooking vinegar 1L",
+    "sku": "SKU-1003",
+    "type": "out",
+    "quantity": 10,
+    "quantityBefore": 10,
+    "quantityAfter": 0,
+    "note": "Sold out",
+    "createdAt": {
+      "$date": "2026-11-30T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-30T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "64a000000000000000000c04"
+    },
+    "item": {
+      "$oid": "64a000000000000000000b04"
+    },
+    "itemName": "Bottled water 500ml",
+    "sku": "SKU-1004",
+    "type": "in",
+    "quantity": 48,
+    "quantityBefore": 16,
+    "quantityAfter": 64,
+    "note": "Restock",
+    "createdAt": {
+      "$date": "2026-12-01T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-01T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "64a000000000000000000c05"
+    },
+    "item": {
+      "$oid": "64a000000000000000000b05"
+    },
+    "itemName": "Bath soap 85g",
+    "sku": "SKU-1005",
+    "type": "adjust",
+    "quantity": 9,
+    "quantityBefore": 11,
+    "quantityAfter": 9,
+    "note": "Stock count correction",
+    "createdAt": {
+      "$date": "2026-12-02T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T08:00:00.000Z"
+    },
+    "__v": 0
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "_id": {
+      "$oid": "64a000000000000000000b01"
+    },
+    "name": "Canned sardines 155g",
+    "sku": "SKU-1001",
+    "category": "Groceries",
+    "quantity": 48,
+    "reorderLevel": 20,
+    "price": 24.5,
+    "supplier": {
+      "$oid": "64a000000000000000000a02"
+    },
+    "createdAt": {
+      "$date": "2026-11-03T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "64a000000000000000000b02"
+    },
+    "name": "Instant noodles",
+    "sku": "SKU-1002",
+    "category": "Groceries",
+    "quantity": 12,
+    "reorderLevel": 30,
+    "price": 16,
+    "supplier": {
+      "$oid": "64a000000000000000000a02"
+    },
+    "createdAt": {
+      "$date": "2026-11-03T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "64a000000000000000000b03"
+    },
+    "name": "Cooking vinegar 1L",
+    "sku": "SKU-1003",
+    "category": "Condiments",
+    "quantity": 0,
+    "reorderLevel": 15,
+    "price": 38,
+    "supplier": {
+      "$oid": "64a000000000000000000a01"
+    },
+    "createdAt": {
+      "$date": "2026-11-03T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "64a000000000000000000b04"
+    },
+    "name": "Bottled water 500ml",
+    "sku": "SKU-1004",
+    "category": "Beverages",
+    "quantity": 64,
+    "reorderLevel": 24,
+    "price": 15,
+    "supplier": {
+      "$oid": "64a000000000000000000a01"
+    },
+    "createdAt": {
+      "$date": "2026-11-03T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "64a000000000000000000b05"
+    },
+    "name": "Bath soap 85g",
+    "sku": "SKU-1005",
+    "category": "Personal care",
+    "quantity": 9,
+    "reorderLevel": 12,
+    "price": 32,
+    "supplier": {
+      "$oid": "64a000000000000000000a03"
+    },
+    "createdAt": {
+      "$date": "2026-11-03T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "64a000000000000000000b06"
+    },
+    "name": "Laundry powder 66g",
+    "sku": "SKU-1006",
+    "category": "Household",
+    "quantity": 120,
+    "reorderLevel": 40,
+    "price": 14.5,
+    "supplier": {
+      "$oid": "64a000000000000000000a03"
+    },
+    "createdAt": {
+      "$date": "2026-11-03T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T08:00:00.000Z"
+    },
+    "__v": 0
+  }
+]

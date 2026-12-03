@@ -1,0 +1,32 @@
+# MongoDB + a web database dashboard (mongo-express) for local development.
+#   start :  docker compose -f database/docker-compose.yml up -d
+#   stop  :  docker compose -f database/docker-compose.yml down
+# MongoDB          -> mongodb://127.0.0.1:27017/stockroom
+# Dashboard (UI)   -> http://localhost:8081   (login: admin / stockroom)
+services:
+  mongo:
+    image: mongo:7
+    container_name: stockroom-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - stockroom-data:/data/db
+      - ./data:/seed-data:ro
+
+  mongo-express:
+    image: mongo-express:1.0.2
+    container_name: stockroom-dashboard
+    restart: unless-stopped
+    depends_on:
+      - mongo
+    ports:
+      - "8081:8081"
+    environment:
+      ME_CONFIG_MONGODB_URL: mongodb://mongo:27017/
+      ME_CONFIG_BASICAUTH: "true"
+      ME_CONFIG_BASICAUTH_USERNAME: admin
+      ME_CONFIG_BASICAUTH_PASSWORD: stockroom
+
+volumes:
+  stockroom-data:

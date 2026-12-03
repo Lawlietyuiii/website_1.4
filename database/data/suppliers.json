@@ -1,0 +1,53 @@
+[
+  {
+    "_id": {
+      "$oid": "64a000000000000000000a01"
+    },
+    "name": "Metro Wholesale Trading",
+    "contactPerson": "Ana Reyes",
+    "phone": "0917 555 0101",
+    "email": "orders@metrowholesale.example",
+    "address": "Divisoria, Manila",
+    "createdAt": {
+      "$date": "2026-11-03T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-03T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "64a000000000000000000a02"
+    },
+    "name": "Harvest Foods Inc.",
+    "contactPerson": "Jun Santos",
+    "phone": "0928 555 0142",
+    "email": "sales@harvestfoods.example",
+    "address": "Quezon City",
+    "createdAt": {
+      "$date": "2026-11-03T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-03T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "64a000000000000000000a03"
+    },
+    "name": "CleanCo Distributors",
+    "contactPerson": "Liza Cruz",
+    "phone": "0935 555 0188",
+    "email": "hello@cleanco.example",
+    "address": "Caloocan City",
+    "createdAt": {
+      "$date": "2026-11-03T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-03T08:00:00.000Z"
+    },
+    "__v": 0
+  }
+]

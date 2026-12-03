@@ -1,0 +1,60 @@
+digraph StockRoom {
+  graph [rankdir=TB, fontname="Helvetica", nodesep=1.0, ranksep=0.9, pad=0.3, bgcolor="white", label="StockRoom - Data Model (MongoDB / Mongoose)", labelloc=t, fontsize=20];
+  node  [shape=plain, fontname="Helvetica", fontsize=12];
+  edge  [fontname="Helvetica", fontsize=11, color="#1f4e79", penwidth=1.6, arrowhead=crow, arrowtail=tee, dir=both];
+
+  suppliers [label=<
+    <table border="1" cellborder="0" cellspacing="0" cellpadding="4">
+      <tr><td bgcolor="#1f4e79" colspan="2"><font color="white"><b>suppliers</b></font></td></tr>
+      <tr><td align="left"><b>_id</b></td><td align="left">ObjectId  PK</td></tr>
+      <tr><td align="left">name</td><td align="left">String  required, unique</td></tr>
+      <tr><td align="left">contactPerson</td><td align="left">String</td></tr>
+      <tr><td align="left">phone</td><td align="left">String</td></tr>
+      <tr><td align="left">email</td><td align="left">String  lowercase</td></tr>
+      <tr><td align="left">address</td><td align="left">String</td></tr>
+      <tr><td align="left">createdAt / updatedAt</td><td align="left">Date</td></tr>
+    </table>>];
+
+  items [label=<
+    <table border="1" cellborder="0" cellspacing="0" cellpadding="4">
+      <tr><td bgcolor="#2e7d32" colspan="2"><font color="white"><b>items</b></font></td></tr>
+      <tr><td align="left"><b>_id</b></td><td align="left">ObjectId  PK</td></tr>
+      <tr><td align="left">name</td><td align="left">String  required</td></tr>
+      <tr><td align="left">sku</td><td align="left">String  required, unique, uppercase</td></tr>
+      <tr><td align="left">category</td><td align="left">String  required</td></tr>
+      <tr><td align="left">quantity</td><td align="left">Number  min 0</td></tr>
+      <tr><td align="left">reorderLevel</td><td align="left">Number  min 0</td></tr>
+      <tr><td align="left">price</td><td align="left">Number  min 0</td></tr>
+      <tr><td align="left"><b>supplier</b></td><td align="left">ObjectId  FK &#8594; suppliers._id</td></tr>
+      <tr><td align="left">createdAt / updatedAt</td><td align="left">Date</td></tr>
+    </table>>];
+
+  stockmovements [label=<
+    <table border="1" cellborder="0" cellspacing="0" cellpadding="4">
+      <tr><td bgcolor="#b45f06" colspan="2"><font color="white"><b>stockmovements</b></font></td></tr>
+      <tr><td align="left"><b>_id</b></td><td align="left">ObjectId  PK</td></tr>
+      <tr><td align="left"><b>item</b></td><td align="left">ObjectId  FK &#8594; items._id</td></tr>
+      <tr><td align="left">itemName, sku</td><td align="left">String  snapshot copy</td></tr>
+      <tr><td align="left">type</td><td align="left">String  enum: in | out | adjust</td></tr>
+      <tr><td align="left">quantity</td><td align="left">Number  min 0</td></tr>
+      <tr><td align="left">quantityBefore / After</td><td align="left">Number</td></tr>
+      <tr><td align="left">note</td><td align="left">String</td></tr>
+      <tr><td align="left">createdAt / updatedAt</td><td align="left">Date</td></tr>
+    </table>>];
+
+  settings [label=<
+    <table border="1" cellborder="0" cellspacing="0" cellpadding="4">
+      <tr><td bgcolor="#6a1b9a" colspan="2"><font color="white"><b>settings</b></font></td></tr>
+      <tr><td align="left"><b>_id</b></td><td align="left">ObjectId  PK</td></tr>
+      <tr><td align="left">key</td><td align="left">String  unique (= "main")</td></tr>
+      <tr><td align="left">storeName</td><td align="left">String</td></tr>
+      <tr><td align="left">managerName / Role</td><td align="left">String</td></tr>
+      <tr><td align="left">defaultReorderLevel</td><td align="left">Number  min 0</td></tr>
+      <tr><td align="left">categories</td><td align="left">[String]</td></tr>
+      <tr><td align="left">createdAt / updatedAt</td><td align="left">Date</td></tr>
+    </table>>];
+
+  suppliers -> items [label="  1 supplier : many items", taillabel="1", headlabel="N"];
+  items -> stockmovements [label="  1 item : many movements", taillabel="1", headlabel="N"];
+  settings -> items [style=dashed, arrowhead=none, arrowtail=none, label="  categories list\n  (logical, no reference)", color="#888888", fontcolor="#555555"];
+}
