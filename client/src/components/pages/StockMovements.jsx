@@ -68,7 +68,7 @@ export default function StockMovements() {
               <tbody>
                 {movements.map((m) => (
                   <tr key={m._id}>
-                    <td>{fmtDate(m.createdAt)}</td>
+                    <td className="nowrap">{fmtDate(m.createdAt)}</td>
                     <td><span className="item-name">{m.itemName}</span><span className="item-sku">{m.sku}</span></td>
                     <td><span className={`badge ${TYPES[m.type].badge}`}>{TYPES[m.type].label}</span></td>
                     <td className="num">{TYPES[m.type].sign}{m.quantity}</td>

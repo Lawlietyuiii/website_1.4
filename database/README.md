@@ -8,7 +8,7 @@ database/
   docker-compose.yml   MongoDB 7 + mongo-express dashboard (optional, needs Docker)
   data/                ready-to-import sample data (MongoDB Extended JSON)
   import.sh / import.ps1   load data/ with mongoimport (macOS-Linux / Windows)
-  data-model.dot / .png    data model (ER diagram) of the 4 collections
+  data-model.dot / .png    data model (ER diagram) of the 4 inventory collections
 ```
 
 ## Collections (data model)
@@ -20,8 +20,10 @@ database/
 | `items` | `server/models/Item.js` | inventory items (SKU, qty, price) | `supplier` → `suppliers._id` |
 | `stockmovements` | `server/models/StockMovement.js` | history of stock in / out / adjust | `item` → `items._id` |
 | `settings` | `server/models/Setting.js` | store name, manager, categories (single doc, `key: "main"`) | none |
+| `users` | `server/models/User.js` | login accounts (name, unique email, bcrypt `passwordHash`); created automatically on first sign-up | none |
 
-Validation lives in the models (required fields, `min: 0`, unique `sku` / supplier `name`, `type` enum).
+The `users` collection is not part of the sample data and is not in the diagram below, which still shows the 4 inventory collections.
+Validation lives in the models (required fields, `min: 0`, unique `sku` / supplier `name` / user `email`, `type` enum).
 Every collection has automatic `createdAt` / `updatedAt` timestamps.
 
 ## Ways to get a database running

@@ -66,7 +66,7 @@ export default function Dashboard() {
             <tbody>
               {movements.map((m) => (
                 <tr key={m._id}>
-                  <td>{fmtDate(m.createdAt)}</td>
+                  <td className="nowrap">{fmtDate(m.createdAt)}</td>
                   <td>{m.itemName}</td>
                   <td><span className={`badge ${m.type === "in" ? "ok" : m.type === "out" ? "bad" : "warn"}`}>{m.type === "in" ? "Stock in" : m.type === "out" ? "Stock out" : "Adjustment"}</span></td>
                   <td className="num">{m.quantity}</td>
